@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Revisao_Apos_Inicio</fullName>
+    <active>true</active>
+    <description>A próxima revisão não pode ser anterior ao início do plano.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Data_Proxima_Revisao__c)), NOT(ISBLANK(Data_Inicio__c)), Data_Proxima_Revisao__c &lt; Data_Inicio__c)</errorConditionFormula>
+    <errorDisplayField>Data_Proxima_Revisao__c</errorDisplayField>
+    <errorMessage>A data da próxima revisão tem de ser posterior à data de início do PII.</errorMessage>
+</ValidationRule>

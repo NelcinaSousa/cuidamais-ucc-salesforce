@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
+    <backgroundEndColor>#FFFFFF</backgroundEndColor>
+    <backgroundFadeDirection>Diagonal</backgroundFadeDirection>
+    <backgroundStartColor>#FFFFFF</backgroundStartColor>
+    <dashboardType>SpecifiedUser</dashboardType>
+    <description>Visão da direção: ocupação, dependência, ocorrências e alertas (dados fictícios).</description>
+    <isGridLayout>false</isGridLayout>
+    <leftSection>
+        <columnSize>Medium</columnSize>
+        <components>
+            <indicatorHighColor>#54C254</indicatorHighColor>
+            <indicatorLowColor>#C25454</indicatorLowColor>
+            <indicatorMiddleColor>#C2C254</indicatorMiddleColor>
+            <componentType>Metric</componentType>
+            <displayUnits>Integer</displayUnits>
+            <header>Ocupação</header>
+            <report>CuidaMais/Ocupacao_Atual</report>
+            <title>Utentes internados</title>
+        </components>
+        <components>
+            <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+            <chartAxisRange>Auto</chartAxisRange>
+            <componentType>Donut</componentType>
+            <displayUnits>Integer</displayUnits>
+            <header>Dependência</header>
+            <report>CuidaMais/Utentes_Por_Dependencia</report>
+            <showValues>true</showValues>
+            <sortBy>RowLabelAscending</sortBy>
+            <title>Por nível de dependência</title>
+        </components>
+    </leftSection>
+    <middleSection>
+        <columnSize>Medium</columnSize>
+        <components>
+            <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+            <chartAxisRange>Auto</chartAxisRange>
+            <componentType>Column</componentType>
+            <displayUnits>Integer</displayUnits>
+            <header>Ocorrências</header>
+            <report>CuidaMais/Ocorrencias_Por_Mes</report>
+            <showValues>true</showValues>
+            <sortBy>RowLabelAscending</sortBy>
+            <title>Ocorrências por mês</title>
+        </components>
+        <components>
+            <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+            <chartAxisRange>Auto</chartAxisRange>
+            <componentType>Bar</componentType>
+            <displayUnits>Integer</displayUnits>
+            <header>Quedas</header>
+            <report>CuidaMais/Quedas_Por_Local</report>
+            <showValues>true</showValues>
+            <sortBy>RowLabelAscending</sortBy>
+            <title>Quedas por local</title>
+        </components>
+    </middleSection>
+    <rightSection>
+        <columnSize>Medium</columnSize>
+        <components>
+            <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+            <indicatorHighColor>#54C254</indicatorHighColor>
+            <indicatorLowColor>#C25454</indicatorLowColor>
+            <indicatorMiddleColor>#C2C254</indicatorMiddleColor>
+            <componentType>Table</componentType>
+            <displayUnits>Integer</displayUnits>
+            <header>Alertas</header>
+            <report>CuidaMais/Utentes_Requerem_Atencao</report>
+            <title>Requerem atenção</title>
+        </components>
+        <components>
+            <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+            <indicatorHighColor>#54C254</indicatorHighColor>
+            <indicatorLowColor>#C25454</indicatorLowColor>
+            <indicatorMiddleColor>#C2C254</indicatorMiddleColor>
+            <componentType>Table</componentType>
+            <displayUnits>Integer</displayUnits>
+            <header>Escalas</header>
+            <report>CuidaMais/Avaliacoes_Risco_Elevado</report>
+            <title>Avaliações com risco elevado</title>
+        </components>
+    </rightSection>
+    <runningUser>user@example.com</runningUser>
+    <textColor>#000000</textColor>
+    <title>CuidaMais — Visão da Direção</title>
+    <titleColor>#0B4F4F</titleColor>
+    <titleSize>12</titleSize>
+</Dashboard>

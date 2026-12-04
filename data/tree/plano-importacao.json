@@ -1,0 +1,20 @@
+[
+  {
+    "sobject": "Utente__c",
+    "files": [
+      "Utente__c.json"
+    ]
+  },
+  {
+    "sobject": "Avaliacao__c",
+    "files": [
+      "Avaliacao__c.json"
+    ]
+  },
+  {
+    "sobject": "Ocorrencia__c",
+    "files": [
+      "Ocorrencia__c.json"
+    ]
+  }
+]

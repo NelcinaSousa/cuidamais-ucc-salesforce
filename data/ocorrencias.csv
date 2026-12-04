@@ -1,0 +1,8 @@
+Utente_Numero_Processo,Tipo__c,Data_Hora__c,Gravidade__c,Local__c,Descricao__c,Acoes_Imediatas__c,Medico_Informado__c,Familia_Informada__c
+UCC-2026-001,Queda,2026-06-12T03:40:00.000Z,Ligeira,Quarto,Encontrada no chão junto à cama durante a noite.,"Avaliação de sinais vitais, gelo no joelho.",true,true
+UCC-2026-006,Queda,2026-08-29T15:10:00.000Z,Sem_Dano,Casa_Banho,Escorregou ao levantar-se da sanita.,"Observação, reforço de ensino sobre campainha.",true,true
+UCC-2026-006,Queda,2026-10-03T07:25:00.000Z,Moderada,Corredor,Queda com traumatismo do punho.,"Imobilização, contacto médico, RX.",true,true
+UCC-2026-003,Ulcera_Pressao,2026-07-02T10:00:00.000Z,Ligeira,Quarto,Úlcera categoria 1 na região sagrada.,"Reforço de posicionamentos 2/2h, colchão de pressão alterna.",true,false
+UCC-2026-002,Agitacao,2026-09-18T21:30:00.000Z,Sem_Dano,Sala_Comum,Agitação psicomotora ao fim do dia.,"Contenção verbal, ambiente calmo.",false,false
+UCC-2026-008,Queda,2026-11-08T12:05:00.000Z,Sem_Dano,Refeitorio,Deslizou da cadeira durante a refeição.,"Reposicionamento, vigilância.",true,true
+UCC-2026-005,Erro_Medicacao,2026-10-22T09:00:00.000Z,Sem_Dano,Quarto,Dose da manhã administrada com 1h de atraso.,Registo e notificação interna.,true,false

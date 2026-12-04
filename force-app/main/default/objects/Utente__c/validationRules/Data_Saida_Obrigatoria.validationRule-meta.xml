@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Data_Saida_Obrigatoria</fullName>
+    <active>true</active>
+    <description>Estados finais (Alta, Óbito, Transferido) exigem data de saída.</description>
+    <errorConditionFormula>AND(OR(ISPICKVAL(Estado__c, "Alta"), ISPICKVAL(Estado__c, "Obito"), ISPICKVAL(Estado__c, "Transferido")), ISBLANK(Data_Alta__c))</errorConditionFormula>
+    <errorDisplayField>Data_Alta__c</errorDisplayField>
+    <errorMessage>Indique a Data de Alta / Saída quando o estado é Alta, Óbito ou Transferido.</errorMessage>
+</ValidationRule>

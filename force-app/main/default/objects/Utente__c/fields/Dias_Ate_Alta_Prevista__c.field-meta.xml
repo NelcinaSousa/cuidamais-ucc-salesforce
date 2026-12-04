@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dias_Ate_Alta_Prevista__c</fullName>
+    <formula>IF(OR(ISBLANK(Data_Prevista_Alta__c), NOT(ISBLANK(Data_Alta__c))), NULL, Data_Prevista_Alta__c - TODAY())</formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <label>Dias até Alta Prevista</label>
+    <precision>5</precision>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+</CustomField>

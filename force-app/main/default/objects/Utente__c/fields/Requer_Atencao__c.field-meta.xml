@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requer_Atencao__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Assinalado automaticamente quando há risco elevado ou queda registada.</inlineHelpText>
+    <label>Requer Atenção</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

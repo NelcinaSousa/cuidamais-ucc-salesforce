@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Risco_Elevado__c</fullName>
+    <formula>OR(
+ AND(ISPICKVAL(Tipo_Avaliacao__c, "Barthel"), Pontuacao__c &lt; 40),
+ AND(ISPICKVAL(Tipo_Avaliacao__c, "Morse"), Pontuacao__c &gt;= 51),
+ AND(ISPICKVAL(Tipo_Avaliacao__c, "Braden"), Pontuacao__c &lt;= 16)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Risco Elevado</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

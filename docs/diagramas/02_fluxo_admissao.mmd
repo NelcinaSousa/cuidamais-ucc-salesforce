@@ -1,0 +1,8 @@
+flowchart TD
+    A([Utente criado<br/>Record-Triggered · After Save<br/>Data de Admissão preenchida]) --> B[Criar PII em Rascunho<br/>revisão = admissão + 90 dias]
+    B --> C[Tarefa: Índice de Barthel<br/>prazo admissão + 48h]
+    C --> D[Tarefa: Escala de Morse<br/>prazo admissão + 48h]
+    D --> E[Tarefa: Escala de Braden<br/>prazo admissão + 48h]
+    E --> F([Fim])
+    style A fill:#0B6E6E,color:#fff
+    style F fill:#e8f4f4

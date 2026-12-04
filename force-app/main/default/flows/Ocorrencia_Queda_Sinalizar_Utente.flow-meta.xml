@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <apiVersion>62.0</apiVersion>
+    <description>Quando é criada uma ocorrência do tipo Queda (por qualquer via: ecrã, importação, API), sinaliza o utente e cria tarefa para reavaliar o risco de queda em 24h.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>fxMotivoQueda</name>
+        <dataType>String</dataType>
+        <expression>"Queda registada em " &amp; TEXT(DATEVALUE({!$Record.Data_Hora__c})) &amp; " (" &amp; TEXT({!$Record.Gravidade__c}) &amp; ")"</expression>
+    </formulas>
+    <formulas>
+        <name>fxAmanha</name>
+        <dataType>Date</dataType>
+        <expression>{!$Flow.CurrentDate} + 1</expression>
+    </formulas>
+    <interviewLabel>UCC 05 - Queda: sinalizar utente e pedir reavaliação de Morse {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>UCC 05 - Queda: sinalizar utente e pedir reavaliação de Morse</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Tarefa_Reavaliar_Morse</name>
+        <label>Tarefa: reavaliar Morse</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Reavaliar risco de queda (Escala de Morse) após queda</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Utente__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>$Record.Utente__r.OwnerId</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>ActivityDate</field>
+            <value>
+                <elementReference>fxAmanha</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Priority</field>
+            <value>
+                <stringValue>High</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Not Started</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Description</field>
+            <value>
+                <elementReference>fxMotivoQueda</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordUpdates>
+        <name>Sinalizar_Utente_Queda</name>
+        <label>Sinalizar utente (Requer Atenção)</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Tarefa_Reavaliar_Morse</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Utente__c</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Requer_Atencao__c</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Motivo_Alerta__c</field>
+            <value>
+                <elementReference>fxMotivoQueda</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Utente__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Sinalizar_Utente_Queda</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Tipo__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Queda</stringValue>
+            </value>
+        </filters>
+        <object>Ocorrencia__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

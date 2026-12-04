@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pontuacao_Dentro_Da_Escala</fullName>
+    <active>true</active>
+    <description>Garante que a pontuação respeita os limites de cada escala.</description>
+    <errorConditionFormula>OR(
+ ISBLANK(Pontuacao__c),
+ AND(ISPICKVAL(Tipo_Avaliacao__c, "Barthel"), OR(Pontuacao__c &lt; 0, Pontuacao__c &gt; 100)),
+ AND(ISPICKVAL(Tipo_Avaliacao__c, "Morse"), OR(Pontuacao__c &lt; 0, Pontuacao__c &gt; 125)),
+ AND(ISPICKVAL(Tipo_Avaliacao__c, "Braden"), OR(Pontuacao__c &lt; 6, Pontuacao__c &gt; 23))
+)</errorConditionFormula>
+    <errorDisplayField>Pontuacao__c</errorDisplayField>
+    <errorMessage>Pontuação obrigatória e dentro dos limites: Barthel 0–100, Morse 0–125, Braden 6–23.</errorMessage>
+</ValidationRule>

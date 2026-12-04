@@ -1,0 +1,11 @@
+flowchart TD
+    A([Botão Registar Ocorrência<br/>na página do Utente · Screen Flow UCC 04]) --> B[/Ecrã: tipo, data e hora, gravidade,<br/>local, descrição, ações, quem foi informado/]
+    B --> C[Criar registo de Ocorrência]
+    C -- erro / regra de validação --> X[/Ecrã de erro com a mensagem/]
+    C --> F[/Ecrã de confirmação<br/>lembrete: reavaliar Morse/]
+    C -. dispara .-> R([UCC 05 · Record-Triggered<br/>Ocorrência criada com Tipo = Queda])
+    R --> E[Sinalizar Utente<br/>Requer Atenção + Motivo]
+    E --> T[Tarefa: reavaliar Escala de Morse<br/>em 24h]
+    style A fill:#0B6E6E,color:#fff
+    style R fill:#0B6E6E,color:#fff
+    style X fill:#fde2e1

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dias_Internamento__c</fullName>
+    <formula>IF(ISBLANK(Data_Admissao__c), NULL, IF(ISBLANK(Data_Alta__c), TODAY(), Data_Alta__c) - Data_Admissao__c)</formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <label>Dias de Internamento</label>
+    <precision>5</precision>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+</CustomField>

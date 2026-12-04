@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Alta_Prevista_Apos_Admissao</fullName>
+    <active>true</active>
+    <description>A data prevista de alta não pode ser anterior à admissão.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Data_Prevista_Alta__c)), Data_Prevista_Alta__c &lt; Data_Admissao__c)</errorConditionFormula>
+    <errorDisplayField>Data_Prevista_Alta__c</errorDisplayField>
+    <errorMessage>A data prevista de alta tem de ser igual ou posterior à data de admissão.</errorMessage>
+</ValidationRule>

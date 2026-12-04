@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Data_Avaliacao_Nao_Futura</fullName>
+    <active>true</active>
+    <description>Não é possível registar avaliações com data futura.</description>
+    <errorConditionFormula>Data_Avaliacao__c &gt; TODAY()</errorConditionFormula>
+    <errorDisplayField>Data_Avaliacao__c</errorDisplayField>
+    <errorMessage>A data da avaliação não pode ser futura.</errorMessage>
+</ValidationRule>

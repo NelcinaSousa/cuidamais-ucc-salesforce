@@ -1,0 +1,197 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef1"
+      },
+      "Name": "Maria Albertina Duarte",
+      "Numero_Processo__c": "UCC-2026-001",
+      "Numero_SNS__c": "900000001",
+      "Data_Nascimento__c": "1938-04-12",
+      "Sexo__c": "Feminino",
+      "Data_Admissao__c": "2026-03-02",
+      "Data_Prevista_Alta__c": "2026-12-04",
+      "Estado__c": "Internado",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "101-A",
+      "Familiar_Referencia__c": "Rui Duarte (filho)",
+      "Contacto_Familiar__c": "+351 910 000 001",
+      "Consentimento_RGPD__c": true
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef2"
+      },
+      "Name": "José Fernandes Lopes",
+      "Numero_Processo__c": "UCC-2026-002",
+      "Numero_SNS__c": "900000002",
+      "Data_Nascimento__c": "1945-09-30",
+      "Sexo__c": "Masculino",
+      "Data_Admissao__c": "2026-04-15",
+      "Data_Prevista_Alta__c": "2027-01-20",
+      "Estado__c": "Internado",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "101-B",
+      "Familiar_Referencia__c": "Ana Lopes (filha)",
+      "Contacto_Familiar__c": "+351 910 000 002",
+      "Consentimento_RGPD__c": true
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef3"
+      },
+      "Name": "Albertina Rosa Mendes",
+      "Numero_Processo__c": "UCC-2026-003",
+      "Numero_SNS__c": "900000003",
+      "Data_Nascimento__c": "1934-01-22",
+      "Sexo__c": "Feminino",
+      "Data_Admissao__c": "2026-05-10",
+      "Data_Prevista_Alta__c": "2026-12-07",
+      "Estado__c": "Internado",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "102-A",
+      "Familiar_Referencia__c": "Carla Mendes (neta)",
+      "Contacto_Familiar__c": "+351 910 000 003",
+      "Consentimento_RGPD__c": true
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef4"
+      },
+      "Name": "Manuel Joaquim Sequeira",
+      "Numero_Processo__c": "UCC-2026-004",
+      "Numero_SNS__c": "900000004",
+      "Data_Nascimento__c": "1941-07-03",
+      "Sexo__c": "Masculino",
+      "Data_Admissao__c": "2026-06-01",
+      "Data_Prevista_Alta__c": "2026-11-15",
+      "Estado__c": "Alta",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "102-B",
+      "Familiar_Referencia__c": "Teresa Sequeira (esposa)",
+      "Contacto_Familiar__c": "+351 910 000 004",
+      "Consentimento_RGPD__c": true,
+      "Data_Alta__c": "2026-11-14"
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef5"
+      },
+      "Name": "Deolinda Graça Pires",
+      "Numero_Processo__c": "UCC-2026-005",
+      "Numero_SNS__c": "900000005",
+      "Data_Nascimento__c": "1950-11-18",
+      "Sexo__c": "Feminino",
+      "Data_Admissao__c": "2026-07-20",
+      "Data_Prevista_Alta__c": "2027-02-10",
+      "Estado__c": "Internado",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "103-A",
+      "Familiar_Referencia__c": "Paulo Pires (filho)",
+      "Contacto_Familiar__c": "+351 910 000 005",
+      "Consentimento_RGPD__c": true
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef6"
+      },
+      "Name": "António Carlos Viegas",
+      "Numero_Processo__c": "UCC-2026-006",
+      "Numero_SNS__c": "900000006",
+      "Data_Nascimento__c": "1939-02-27",
+      "Sexo__c": "Masculino",
+      "Data_Admissao__c": "2026-08-05",
+      "Data_Prevista_Alta__c": "2027-01-05",
+      "Estado__c": "Internado",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "103-B",
+      "Familiar_Referencia__c": "Sofia Viegas (filha)",
+      "Contacto_Familiar__c": "+351 910 000 006",
+      "Consentimento_RGPD__c": true
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef7"
+      },
+      "Name": "Florinda Assunção Gomes",
+      "Numero_Processo__c": "UCC-2026-007",
+      "Numero_SNS__c": "900000007",
+      "Data_Nascimento__c": "1936-06-09",
+      "Sexo__c": "Feminino",
+      "Data_Admissao__c": "2026-02-11",
+      "Data_Prevista_Alta__c": "2026-10-30",
+      "Estado__c": "Obito",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "104-A",
+      "Familiar_Referencia__c": "Luís Gomes (filho)",
+      "Contacto_Familiar__c": "+351 910 000 007",
+      "Consentimento_RGPD__c": true,
+      "Data_Alta__c": "2026-10-02"
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef8"
+      },
+      "Name": "Joaquim Pedro Cavaco",
+      "Numero_Processo__c": "UCC-2026-008",
+      "Numero_SNS__c": "900000008",
+      "Data_Nascimento__c": "1947-12-01",
+      "Sexo__c": "Masculino",
+      "Data_Admissao__c": "2026-09-14",
+      "Data_Prevista_Alta__c": "2027-03-01",
+      "Estado__c": "Internado",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "104-B",
+      "Familiar_Referencia__c": "Marta Cavaco (sobrinha)",
+      "Contacto_Familiar__c": "+351 910 000 008",
+      "Consentimento_RGPD__c": true
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef9"
+      },
+      "Name": "Isaura Maria Correia",
+      "Numero_Processo__c": "UCC-2026-009",
+      "Numero_SNS__c": "900000009",
+      "Data_Nascimento__c": "1943-03-16",
+      "Sexo__c": "Feminino",
+      "Data_Admissao__c": "2026-10-01",
+      "Data_Prevista_Alta__c": "2026-11-25",
+      "Estado__c": "Transferido",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "105-A",
+      "Familiar_Referencia__c": "Nuno Correia (filho)",
+      "Contacto_Familiar__c": "+351 910 000 009",
+      "Consentimento_RGPD__c": true,
+      "Data_Alta__c": "2026-11-20"
+    },
+    {
+      "attributes": {
+        "type": "Utente__c",
+        "referenceId": "UtenteRef10"
+      },
+      "Name": "Ernesto Silva Martins",
+      "Numero_Processo__c": "UCC-2026-010",
+      "Numero_SNS__c": "900000010",
+      "Data_Nascimento__c": "1952-08-21",
+      "Sexo__c": "Masculino",
+      "Data_Admissao__c": "2026-11-26",
+      "Data_Prevista_Alta__c": "2027-05-26",
+      "Estado__c": "Em_Avaliacao",
+      "Tipologia__c": "ULDM",
+      "Quarto_Cama__c": "105-B",
+      "Familiar_Referencia__c": "Rita Martins (filha)",
+      "Contacto_Familiar__c": "+351 910 000 010",
+      "Consentimento_RGPD__c": true
+    }
+  ]
+}

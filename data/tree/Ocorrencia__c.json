@@ -1,0 +1,109 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Ocorrencia__c",
+        "referenceId": "OcRef1"
+      },
+      "Utente__c": "@UtenteRef1",
+      "Tipo__c": "Queda",
+      "Data_Hora__c": "2026-06-12T03:40:00.000Z",
+      "Gravidade__c": "Ligeira",
+      "Local__c": "Quarto",
+      "Descricao__c": "Encontrada no chão junto à cama durante a noite.",
+      "Acoes_Imediatas__c": "Avaliação de sinais vitais, gelo no joelho.",
+      "Medico_Informado__c": true,
+      "Familia_Informada__c": true
+    },
+    {
+      "attributes": {
+        "type": "Ocorrencia__c",
+        "referenceId": "OcRef2"
+      },
+      "Utente__c": "@UtenteRef6",
+      "Tipo__c": "Queda",
+      "Data_Hora__c": "2026-08-29T15:10:00.000Z",
+      "Gravidade__c": "Sem_Dano",
+      "Local__c": "Casa_Banho",
+      "Descricao__c": "Escorregou ao levantar-se da sanita.",
+      "Acoes_Imediatas__c": "Observação, reforço de ensino sobre campainha.",
+      "Medico_Informado__c": true,
+      "Familia_Informada__c": true
+    },
+    {
+      "attributes": {
+        "type": "Ocorrencia__c",
+        "referenceId": "OcRef3"
+      },
+      "Utente__c": "@UtenteRef6",
+      "Tipo__c": "Queda",
+      "Data_Hora__c": "2026-10-03T07:25:00.000Z",
+      "Gravidade__c": "Moderada",
+      "Local__c": "Corredor",
+      "Descricao__c": "Queda com traumatismo do punho.",
+      "Acoes_Imediatas__c": "Imobilização, contacto médico, RX.",
+      "Medico_Informado__c": true,
+      "Familia_Informada__c": true
+    },
+    {
+      "attributes": {
+        "type": "Ocorrencia__c",
+        "referenceId": "OcRef4"
+      },
+      "Utente__c": "@UtenteRef3",
+      "Tipo__c": "Ulcera_Pressao",
+      "Data_Hora__c": "2026-07-02T10:00:00.000Z",
+      "Gravidade__c": "Ligeira",
+      "Local__c": "Quarto",
+      "Descricao__c": "Úlcera categoria 1 na região sagrada.",
+      "Acoes_Imediatas__c": "Reforço de posicionamentos 2/2h, colchão de pressão alterna.",
+      "Medico_Informado__c": true,
+      "Familia_Informada__c": false
+    },
+    {
+      "attributes": {
+        "type": "Ocorrencia__c",
+        "referenceId": "OcRef5"
+      },
+      "Utente__c": "@UtenteRef2",
+      "Tipo__c": "Agitacao",
+      "Data_Hora__c": "2026-09-18T21:30:00.000Z",
+      "Gravidade__c": "Sem_Dano",
+      "Local__c": "Sala_Comum",
+      "Descricao__c": "Agitação psicomotora ao fim do dia.",
+      "Acoes_Imediatas__c": "Contenção verbal, ambiente calmo.",
+      "Medico_Informado__c": false,
+      "Familia_Informada__c": false
+    },
+    {
+      "attributes": {
+        "type": "Ocorrencia__c",
+        "referenceId": "OcRef6"
+      },
+      "Utente__c": "@UtenteRef8",
+      "Tipo__c": "Queda",
+      "Data_Hora__c": "2026-11-08T12:05:00.000Z",
+      "Gravidade__c": "Sem_Dano",
+      "Local__c": "Refeitorio",
+      "Descricao__c": "Deslizou da cadeira durante a refeição.",
+      "Acoes_Imediatas__c": "Reposicionamento, vigilância.",
+      "Medico_Informado__c": true,
+      "Familia_Informada__c": true
+    },
+    {
+      "attributes": {
+        "type": "Ocorrencia__c",
+        "referenceId": "OcRef7"
+      },
+      "Utente__c": "@UtenteRef5",
+      "Tipo__c": "Erro_Medicacao",
+      "Data_Hora__c": "2026-10-22T09:00:00.000Z",
+      "Gravidade__c": "Sem_Dano",
+      "Local__c": "Quarto",
+      "Descricao__c": "Dose da manhã administrada com 1h de atraso.",
+      "Acoes_Imediatas__c": "Registo e notificação interna.",
+      "Medico_Informado__c": true,
+      "Familia_Informada__c": false
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <apiVersion>62.0</apiVersion>
+    <description>Fluxo de ecrã lançado a partir da página do utente (Quick Action) para registar uma queda ou outra ocorrência em menos de 1 minuto. A sinalização do utente em caso de queda é feita pelo fluxo UCC 05.</description>
+    <dynamicChoiceSets>
+        <name>pcsTipo</name>
+        <dataType>Picklist</dataType>
+        <displayField xsi:nil="true"/>
+        <object xsi:nil="true"/>
+        <picklistField>Tipo__c</picklistField>
+        <picklistObject>Ocorrencia__c</picklistObject>
+    </dynamicChoiceSets>
+    <dynamicChoiceSets>
+        <name>pcsGravidade</name>
+        <dataType>Picklist</dataType>
+        <displayField xsi:nil="true"/>
+        <object xsi:nil="true"/>
+        <picklistField>Gravidade__c</picklistField>
+        <picklistObject>Ocorrencia__c</picklistObject>
+    </dynamicChoiceSets>
+    <dynamicChoiceSets>
+        <name>pcsLocal</name>
+        <dataType>Picklist</dataType>
+        <displayField xsi:nil="true"/>
+        <object xsi:nil="true"/>
+        <picklistField>Local__c</picklistField>
+        <picklistObject>Ocorrencia__c</picklistObject>
+    </dynamicChoiceSets>
+    <environments>Default</environments>
+    <interviewLabel>UCC 04 - Registo rápido de ocorrência (queda) {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>UCC 04 - Registo rápido de ocorrência (queda)</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <recordCreates>
+        <name>Criar_Ocorrencia</name>
+        <label>Criar ocorrência</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Ecra_Confirmacao</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>Ecra_Erro</targetReference>
+        </faultConnector>
+        <inputAssignments>
+            <field>Utente__c</field>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Tipo__c</field>
+            <value>
+                <elementReference>inTipo</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Data_Hora__c</field>
+            <value>
+                <elementReference>inDataHora</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Gravidade__c</field>
+            <value>
+                <elementReference>inGravidade</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Local__c</field>
+            <value>
+                <elementReference>inLocal</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Descricao__c</field>
+            <value>
+                <elementReference>inDescricao</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Acoes_Imediatas__c</field>
+            <value>
+                <elementReference>inAcoes</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Medico_Informado__c</field>
+            <value>
+                <elementReference>inMedicoInformado</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Familia_Informada__c</field>
+            <value>
+                <elementReference>inFamiliaInformada</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Ocorrencia__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <screens>
+        <name>Ecra_Registo</name>
+        <label>Registar ocorrência</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>Criar_Ocorrencia</targetReference>
+        </connector>
+        <fields>
+            <name>inTipo</name>
+            <choiceReferences>pcsTipo</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Tipo de ocorrência</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <isRequired>true</isRequired>
+        </fields>
+        <fields>
+            <name>inDataHora</name>
+            <dataType>DateTime</dataType>
+            <defaultValue>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </defaultValue>
+            <fieldText>Data e hora</fieldText>
+            <fieldType>InputField</fieldType>
+            <isRequired>true</isRequired>
+        </fields>
+        <fields>
+            <name>inGravidade</name>
+            <choiceReferences>pcsGravidade</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Gravidade</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <isRequired>true</isRequired>
+        </fields>
+        <fields>
+            <name>inLocal</name>
+            <choiceReferences>pcsLocal</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Local</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <isRequired>false</isRequired>
+        </fields>
+        <fields>
+            <name>inDescricao</name>
+            <fieldText>Descrição do que aconteceu</fieldText>
+            <fieldType>LargeTextArea</fieldType>
+            <isRequired>true</isRequired>
+        </fields>
+        <fields>
+            <name>inAcoes</name>
+            <fieldText>Ações imediatas realizadas</fieldText>
+            <fieldType>LargeTextArea</fieldType>
+            <isRequired>false</isRequired>
+        </fields>
+        <fields>
+            <name>inMedicoInformado</name>
+            <dataType>Boolean</dataType>
+            <defaultValue>
+                <booleanValue>false</booleanValue>
+            </defaultValue>
+            <fieldText>Médico/enfermeiro informado</fieldText>
+            <fieldType>InputField</fieldType>
+            <isRequired>true</isRequired>
+        </fields>
+        <fields>
+            <name>inFamiliaInformada</name>
+            <dataType>Boolean</dataType>
+            <defaultValue>
+                <booleanValue>false</booleanValue>
+            </defaultValue>
+            <fieldText>Família informada</fieldText>
+            <fieldType>InputField</fieldType>
+            <isRequired>true</isRequired>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <screens>
+        <name>Ecra_Confirmacao</name>
+        <label>Ocorrência registada</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>dtSucesso</name>
+            <fieldText>&lt;p&gt;&lt;b&gt;Ocorrência registada com sucesso.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Se foi uma queda, o utente ficou assinalado como &lt;i&gt;Requer Atenção&lt;/i&gt;. Lembre-se de reavaliar o risco de queda (Escala de Morse).&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <screens>
+        <name>Ecra_Erro</name>
+        <label>Não foi possível registar</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>dtErro</name>
+            <fieldText>&lt;p&gt;&lt;b&gt;Não foi possível guardar a ocorrência.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;{!$Flow.FaultMessage}&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Ecra_Registo</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>recordId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

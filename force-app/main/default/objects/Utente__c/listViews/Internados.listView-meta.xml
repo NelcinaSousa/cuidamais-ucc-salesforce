@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Internados</fullName>
+    <columns>NAME</columns>
+    <columns>Numero_Processo__c</columns>
+    <columns>Estado__c</columns>
+    <columns>Nivel_Dependencia__c</columns>
+    <columns>Quarto_Cama__c</columns>
+    <columns>Data_Admissao__c</columns>
+    <columns>Data_Prevista_Alta__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Estado__c</field>
+        <operation>equals</operation>
+        <value>Internado</value>
+    </filters>
+    <label>Utentes internados</label>
+</ListView>

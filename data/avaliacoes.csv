@@ -1,0 +1,14 @@
+Utente_Numero_Processo,Tipo_Avaliacao__c,Data_Avaliacao__c,Pontuacao__c,Observacoes__c
+UCC-2026-001,Barthel,2026-03-03,35,Dependente nas transferências e higiene.
+UCC-2026-001,Morse,2026-03-03,55,"Marcha instável, usa andarilho."
+UCC-2026-001,Braden,2026-03-03,15,Mobilidade reduzida no leito.
+UCC-2026-002,Barthel,2026-04-16,65,
+UCC-2026-002,Morse,2026-04-16,30,
+UCC-2026-003,Barthel,2026-05-11,15,Acamada.
+UCC-2026-003,Braden,2026-05-11,11,Risco elevado - plano de posicionamentos.
+UCC-2026-005,Barthel,2026-07-21,80,
+UCC-2026-006,Barthel,2026-08-06,45,
+UCC-2026-006,Morse,2026-08-06,60,Duas quedas no domicílio antes da admissão.
+UCC-2026-008,Barthel,2026-09-15,55,
+UCC-2026-008,Braden,2026-09-15,18,
+UCC-2026-001,Barthel,2026-09-01,40,Reavaliação: ligeira melhoria.

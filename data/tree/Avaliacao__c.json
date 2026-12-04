@@ -1,0 +1,147 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef1"
+      },
+      "Utente__c": "@UtenteRef1",
+      "Tipo_Avaliacao__c": "Barthel",
+      "Data_Avaliacao__c": "2026-03-03",
+      "Pontuacao__c": 35,
+      "Observacoes__c": "Dependente nas transferências e higiene."
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef2"
+      },
+      "Utente__c": "@UtenteRef1",
+      "Tipo_Avaliacao__c": "Morse",
+      "Data_Avaliacao__c": "2026-03-03",
+      "Pontuacao__c": 55,
+      "Observacoes__c": "Marcha instável, usa andarilho."
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef3"
+      },
+      "Utente__c": "@UtenteRef1",
+      "Tipo_Avaliacao__c": "Braden",
+      "Data_Avaliacao__c": "2026-03-03",
+      "Pontuacao__c": 15,
+      "Observacoes__c": "Mobilidade reduzida no leito."
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef4"
+      },
+      "Utente__c": "@UtenteRef2",
+      "Tipo_Avaliacao__c": "Barthel",
+      "Data_Avaliacao__c": "2026-04-16",
+      "Pontuacao__c": 65,
+      "Observacoes__c": ""
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef5"
+      },
+      "Utente__c": "@UtenteRef2",
+      "Tipo_Avaliacao__c": "Morse",
+      "Data_Avaliacao__c": "2026-04-16",
+      "Pontuacao__c": 30,
+      "Observacoes__c": ""
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef6"
+      },
+      "Utente__c": "@UtenteRef3",
+      "Tipo_Avaliacao__c": "Barthel",
+      "Data_Avaliacao__c": "2026-05-11",
+      "Pontuacao__c": 15,
+      "Observacoes__c": "Acamada."
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef7"
+      },
+      "Utente__c": "@UtenteRef3",
+      "Tipo_Avaliacao__c": "Braden",
+      "Data_Avaliacao__c": "2026-05-11",
+      "Pontuacao__c": 11,
+      "Observacoes__c": "Risco elevado - plano de posicionamentos."
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef8"
+      },
+      "Utente__c": "@UtenteRef5",
+      "Tipo_Avaliacao__c": "Barthel",
+      "Data_Avaliacao__c": "2026-07-21",
+      "Pontuacao__c": 80,
+      "Observacoes__c": ""
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef9"
+      },
+      "Utente__c": "@UtenteRef6",
+      "Tipo_Avaliacao__c": "Barthel",
+      "Data_Avaliacao__c": "2026-08-06",
+      "Pontuacao__c": 45,
+      "Observacoes__c": ""
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef10"
+      },
+      "Utente__c": "@UtenteRef6",
+      "Tipo_Avaliacao__c": "Morse",
+      "Data_Avaliacao__c": "2026-08-06",
+      "Pontuacao__c": 60,
+      "Observacoes__c": "Duas quedas no domicílio antes da admissão."
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef11"
+      },
+      "Utente__c": "@UtenteRef8",
+      "Tipo_Avaliacao__c": "Barthel",
+      "Data_Avaliacao__c": "2026-09-15",
+      "Pontuacao__c": 55,
+      "Observacoes__c": ""
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef12"
+      },
+      "Utente__c": "@UtenteRef8",
+      "Tipo_Avaliacao__c": "Braden",
+      "Data_Avaliacao__c": "2026-09-15",
+      "Pontuacao__c": 18,
+      "Observacoes__c": ""
+    },
+    {
+      "attributes": {
+        "type": "Avaliacao__c",
+        "referenceId": "AvRef13"
+      },
+      "Utente__c": "@UtenteRef1",
+      "Tipo_Avaliacao__c": "Barthel",
+      "Data_Avaliacao__c": "2026-09-01",
+      "Pontuacao__c": 40,
+      "Observacoes__c": "Reavaliação: ligeira melhoria."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+flowchart TD
+    subgraph S1 [03a · Diário 07:00 · PII com estado Em vigor]
+        A1([Para cada PII em vigor]) --> B1{Data da próxima revisão?}
+        B1 -- daqui a 7 dias --> C1[Tarefa ao Gestor de Caso<br/>preparar reunião multidisciplinar]
+        B1 -- hoje --> D1[Mudar estado do PII<br/>para Em revisão]
+        B1 -- outra --> E1([Nada a fazer])
+    end
+    subgraph S2 [03b · Diário 07:15 · Utentes Internados]
+        A2([Para cada utente internado]) --> B2{Alta prevista<br/>daqui a 7 dias?}
+        B2 -- Sim --> C2[Tarefa: preparar alta<br/>família, ensinos, ECL]
+        B2 -- Não --> E2([Fim])
+    end
+    style A1 fill:#0B6E6E,color:#fff
+    style A2 fill:#0B6E6E,color:#fff

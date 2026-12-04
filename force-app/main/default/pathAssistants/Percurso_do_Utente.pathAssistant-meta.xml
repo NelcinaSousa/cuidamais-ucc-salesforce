@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Utente__c</entityName>
+    <fieldName>Estado__c</fieldName>
+    <masterLabel>Percurso do Utente</masterLabel>
+    <pathAssistantSteps><fieldNames>Data_Admissao__c</fieldNames><fieldNames>Quarto_Cama__c</fieldNames><fieldNames>Familiar_Referencia__c</fieldNames>
+        <info>&lt;p&gt;Confirmar dados de admissão. Fazer as avaliações iniciais (Barthel, Morse, Braden) nas primeiras 48h.&lt;/p&gt;</info>
+        <picklistValueName>Em_Avaliacao</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps><fieldNames>Nivel_Dependencia__c</fieldNames><fieldNames>Data_Prevista_Alta__c</fieldNames><fieldNames>Requer_Atencao__c</fieldNames>
+        <info>&lt;p&gt;Garantir que o PII está Em vigor e que as tarefas de avaliação foram concluídas.&lt;/p&gt;</info>
+        <picklistValueName>Internado</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps><fieldNames>Data_Alta__c</fieldNames>
+        <info>&lt;p&gt;Registar a data de alta. Confirmar ensinos ao cuidador e nota de alta.&lt;/p&gt;</info>
+        <picklistValueName>Alta</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps><fieldNames>Data_Alta__c</fieldNames>
+        <info>&lt;p&gt;Registar a data do óbito e encerrar o PII.&lt;/p&gt;</info>
+        <picklistValueName>Obito</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps><fieldNames>Data_Alta__c</fieldNames>
+        <info>&lt;p&gt;Registar a data de saída e o destino nas observações do PII.&lt;/p&gt;</info>
+        <picklistValueName>Transferido</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>

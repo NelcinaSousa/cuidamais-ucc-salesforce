@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Data_Proxima_Revisao__c</fullName>
+    <inlineHelpText>Por defeito, 90 dias após o início ou a última revisão.</inlineHelpText>
+    <label>Data da Próxima Revisão</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Date</type>
+</CustomField>

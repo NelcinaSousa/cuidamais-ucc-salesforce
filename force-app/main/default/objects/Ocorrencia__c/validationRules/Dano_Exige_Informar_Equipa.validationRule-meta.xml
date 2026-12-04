@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dano_Exige_Informar_Equipa</fullName>
+    <active>true</active>
+    <description>Ocorrências com dano moderado ou grave exigem que a equipa clínica seja informada.</description>
+    <errorConditionFormula>AND(OR(ISPICKVAL(Gravidade__c, "Moderada"), ISPICKVAL(Gravidade__c, "Grave")), NOT(Medico_Informado__c))</errorConditionFormula>
+    <errorDisplayField>Medico_Informado__c</errorDisplayField>
+    <errorMessage>Ocorrências com dano moderado ou grave exigem que o médico/enfermeiro seja informado.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tipo__c</fullName>
+    <label>Tipo de Ocorrência</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Queda</fullName>
+                <default>false</default>
+                <label>Queda</label>
+            </value>
+            <value>
+                <fullName>Ulcera_Pressao</fullName>
+                <default>false</default>
+                <label>Úlcera por pressão</label>
+            </value>
+            <value>
+                <fullName>Erro_Medicacao</fullName>
+                <default>false</default>
+                <label>Erro de medicação</label>
+            </value>
+            <value>
+                <fullName>Agitacao</fullName>
+                <default>false</default>
+                <label>Agitação / alteração de comportamento</label>
+            </value>
+            <value>
+                <fullName>Outro</fullName>
+                <default>false</default>
+                <label>Outro</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

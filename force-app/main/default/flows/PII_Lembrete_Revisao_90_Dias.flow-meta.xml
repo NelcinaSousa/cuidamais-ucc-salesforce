@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <apiVersion>62.0</apiVersion>
+    <decisions>
+        <name>Decisao_Data_Revisao</name>
+        <label>Quando é a revisão?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Nada a fazer</defaultConnectorLabel>
+        <rules>
+            <name>Revisao_Em_7_Dias</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Data_Proxima_Revisao__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>fxDaqui7Dias</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Tarefa_Preparar_Revisao</targetReference>
+            </connector>
+            <label>Revisão daqui a 7 dias</label>
+        </rules>
+        <rules>
+            <name>Revisao_Hoje</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Data_Proxima_Revisao__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>$Flow.CurrentDate</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Marcar_Em_Revisao</targetReference>
+            </connector>
+            <label>Revisão hoje</label>
+        </rules>
+    </decisions>
+    <description>Corre diariamente sobre os PII em vigor: 7 dias antes da data de revisão cria uma tarefa para o gestor de caso; no próprio dia muda o estado do PII para Em revisão.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>fxDaqui7Dias</name>
+        <dataType>Date</dataType>
+        <expression>{!$Flow.CurrentDate} + 7</expression>
+    </formulas>
+    <formulas>
+        <name>fxResponsavel</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!$Record.Responsavel__c}), {!$Record.Utente__r.OwnerId}, {!$Record.Responsavel__c})</expression>
+    </formulas>
+    <interviewLabel>UCC 03a - Agendado: lembrete de revisão do PII {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>UCC 03a - Agendado: lembrete de revisão do PII</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Tarefa_Preparar_Revisao</name>
+        <label>Tarefa: preparar revisão do PII</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Preparar revisão do PII (reunião da equipa multidisciplinar)</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>fxResponsavel</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>ActivityDate</field>
+            <value>
+                <elementReference>$Record.Data_Proxima_Revisao__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Priority</field>
+            <value>
+                <stringValue>Normal</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Not Started</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordUpdates>
+        <name>Marcar_Em_Revisao</name>
+        <label>Marcar PII como Em revisão</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Estado__c</field>
+            <value>
+                <stringValue>Em_Revisao</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Plano_Individual_Intervencao__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Decisao_Data_Revisao</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Estado__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Em_Vigor</stringValue>
+            </value>
+        </filters>
+        <object>Plano_Individual_Intervencao__c</object>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>2026-12-01</startDate>
+            <startTime>07:00:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

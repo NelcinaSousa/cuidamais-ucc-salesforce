@@ -1,0 +1,42 @@
+erDiagram
+    UTENTE ||--o{ PLANO_INDIVIDUAL_INTERVENCAO : "tem (master-detail)"
+    UTENTE ||--o{ AVALIACAO : "tem (master-detail)"
+    UTENTE ||--o{ OCORRENCIA : "tem (master-detail)"
+    UTENTE ||--o{ TASK : "atividades"
+    USER ||--o{ PLANO_INDIVIDUAL_INTERVENCAO : "responsavel (lookup)"
+    UTENTE {
+        Text Name "Nome do Utente"
+        Text Numero_Processo__c "ID externo, unico"
+        Picklist Estado__c "Em avaliacao, Internado, Alta, Obito, Transferido"
+        Picklist Nivel_Dependencia__c "atualizado pelo fluxo"
+        Date Data_Admissao__c "obrigatorio"
+        Date Data_Prevista_Alta__c
+        Formula Idade__c
+        Formula Dias_Internamento__c
+        Rollup Total_Quedas__c "COUNT filtrado"
+        Rollup Data_Ultima_Avaliacao__c "MAX"
+        Checkbox Requer_Atencao__c
+    }
+    PLANO_INDIVIDUAL_INTERVENCAO {
+        AutoNumber Name "PII-0000"
+        Picklist Estado__c "Rascunho, Em vigor, Em revisao, Encerrado"
+        Date Data_Inicio__c
+        Date Data_Proxima_Revisao__c "+90 dias"
+        LongText Objetivos__c
+        Formula Revisao_Em_Atraso__c
+    }
+    AVALIACAO {
+        AutoNumber Name "AV-0000"
+        Picklist Tipo_Avaliacao__c "Barthel, Morse, Braden"
+        Date Data_Avaliacao__c
+        Number Pontuacao__c
+        Formula Classificacao__c
+        Formula Risco_Elevado__c
+    }
+    OCORRENCIA {
+        AutoNumber Name "OC-0000"
+        Picklist Tipo__c "Queda, Ulcera, Erro medicacao..."
+        DateTime Data_Hora__c
+        Picklist Gravidade__c
+        Checkbox Medico_Informado__c
+    }

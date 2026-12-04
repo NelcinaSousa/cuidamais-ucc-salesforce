@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quedas_Este_Mes</fullName>
+    <columns>NAME</columns>
+    <columns>Utente__c</columns>
+    <columns>Data_Hora__c</columns>
+    <columns>Gravidade__c</columns>
+    <columns>Local__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Tipo__c</field>
+        <operation>equals</operation>
+        <value>Queda</value>
+    </filters>
+    <filters>
+        <field>Data_Hora__c</field>
+        <operation>equals</operation>
+        <value>THIS_MONTH</value>
+    </filters>
+    <label>Quedas este mês</label>
+</ListView>

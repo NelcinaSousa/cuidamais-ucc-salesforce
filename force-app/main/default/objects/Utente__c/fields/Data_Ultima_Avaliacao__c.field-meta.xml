@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Data_Ultima_Avaliacao__c</fullName>
+    <label>Data da Última Avaliação</label>
+    <summarizedField>Avaliacao__c.Data_Avaliacao__c</summarizedField>
+    <summaryForeignKey>Avaliacao__c.Utente__c</summaryForeignKey>
+    <summaryOperation>max</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

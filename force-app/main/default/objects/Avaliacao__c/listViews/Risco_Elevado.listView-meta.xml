@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Risco_Elevado</fullName>
+    <columns>NAME</columns>
+    <columns>Utente__c</columns>
+    <columns>Tipo_Avaliacao__c</columns>
+    <columns>Pontuacao__c</columns>
+    <columns>Classificacao__c</columns>
+    <columns>Data_Avaliacao__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Risco_Elevado__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Avaliações com risco elevado</label>
+</ListView>

@@ -1,0 +1,11 @@
+Name,Numero_Processo__c,Numero_SNS__c,Data_Nascimento__c,Sexo__c,Data_Admissao__c,Data_Prevista_Alta__c,Data_Alta__c,Estado__c,Tipologia__c,Quarto_Cama__c,Familiar_Referencia__c,Contacto_Familiar__c
+Maria Albertina Duarte,UCC-2026-001,900000001,1938-04-12,Feminino,2026-03-02,2026-12-04,,Internado,ULDM,101-A,Rui Duarte (filho),+351 910 000 001
+José Fernandes Lopes,UCC-2026-002,900000002,1945-09-30,Masculino,2026-04-15,2027-01-20,,Internado,ULDM,101-B,Ana Lopes (filha),+351 910 000 002
+Albertina Rosa Mendes,UCC-2026-003,900000003,1934-01-22,Feminino,2026-05-10,2026-12-07,,Internado,ULDM,102-A,Carla Mendes (neta),+351 910 000 003
+Manuel Joaquim Sequeira,UCC-2026-004,900000004,1941-07-03,Masculino,2026-06-01,2026-11-15,2026-11-14,Alta,ULDM,102-B,Teresa Sequeira (esposa),+351 910 000 004
+Deolinda Graça Pires,UCC-2026-005,900000005,1950-11-18,Feminino,2026-07-20,2027-02-10,,Internado,ULDM,103-A,Paulo Pires (filho),+351 910 000 005
+António Carlos Viegas,UCC-2026-006,900000006,1939-02-27,Masculino,2026-08-05,2027-01-05,,Internado,ULDM,103-B,Sofia Viegas (filha),+351 910 000 006
+Florinda Assunção Gomes,UCC-2026-007,900000007,1936-06-09,Feminino,2026-02-11,2026-10-30,2026-10-02,Obito,ULDM,104-A,Luís Gomes (filho),+351 910 000 007
+Joaquim Pedro Cavaco,UCC-2026-008,900000008,1947-12-01,Masculino,2026-09-14,2027-03-01,,Internado,ULDM,104-B,Marta Cavaco (sobrinha),+351 910 000 008
+Isaura Maria Correia,UCC-2026-009,900000009,1943-03-16,Feminino,2026-10-01,2026-11-25,2026-11-20,Transferido,ULDM,105-A,Nuno Correia (filho),+351 910 000 009
+Ernesto Silva Martins,UCC-2026-010,900000010,1952-08-21,Masculino,2026-11-26,2027-05-26,,Em_Avaliacao,ULDM,105-B,Rita Martins (filha),+351 910 000 010

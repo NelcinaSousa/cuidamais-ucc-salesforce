@@ -1,0 +1,23 @@
+flowchart LR
+    subgraph Equipa [Equipa da UCC]
+        AX[Auxiliares]:::p
+        ENF[Enfermagem]:::p
+        GC[Gestor de Caso / Direção]:::p
+    end
+    subgraph SF [Salesforce · App Lightning CuidaMais UCC]
+        U[(Utente)]
+        P[(PII)]
+        AV[(Avaliação)]
+        OC[(Ocorrência)]
+        FL{{6 Flows<br/>automações}}
+        RD[[Relatórios e<br/>Dashboard]]
+    end
+    AX -- regista quedas --> OC
+    ENF -- regista escalas --> AV
+    GC -- gere admissões/altas --> U
+    U --- P & AV & OC
+    FL -. tarefas, alertas, emails .-> ENF
+    FL -. lembretes PII / alta .-> GC
+    U & AV & OC --> RD
+    RD --> GC
+    classDef p fill:#e8f4f4,stroke:#0B6E6E

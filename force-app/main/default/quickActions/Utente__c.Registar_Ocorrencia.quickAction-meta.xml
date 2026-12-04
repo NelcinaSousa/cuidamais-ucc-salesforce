@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Abre o fluxo de ecrã UCC 04 para registar uma queda ou outra ocorrência.</description>
+    <flowDefinition>Registo_Rapido_Ocorrencia</flowDefinition>
+    <label>Registar Ocorrência</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

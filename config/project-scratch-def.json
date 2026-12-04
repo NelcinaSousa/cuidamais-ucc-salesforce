@@ -1,0 +1,14 @@
+{
+  "orgName": "CuidaMais UCC (demo)",
+  "edition": "Developer",
+  "language": "pt_PT",
+  "country": "PT",
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "emailAdministrationSettings": {
+      "enableEnhancedEmailEnabled": true
+    }
+  }
+}

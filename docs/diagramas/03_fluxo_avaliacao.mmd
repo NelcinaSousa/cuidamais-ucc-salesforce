@@ -1,0 +1,13 @@
+flowchart TD
+    A([Avaliação criada<br/>Record-Triggered · After Save]) --> B{É Índice de Barthel?}
+    B -- Sim --> C[Atualizar Utente<br/>Nível de Dependência + Último score]
+    B -- Outra escala --> D
+    C --> D{Risco elevado?<br/>Barthel &lt; 40 · Morse ≥ 51 · Braden ≤ 16}
+    D -- Não --> Z([Fim])
+    D -- Sim --> E[Sinalizar Utente<br/>Requer Atenção + Motivo]
+    E --> F[Tarefa para Enfermagem<br/>rever plano em 24h]
+    F --> G[Email de alerta<br/>à equipa de enfermagem]
+    G --> Z
+    style A fill:#0B6E6E,color:#fff
+    style E fill:#fde2e1
+    style G fill:#fde2e1
