@@ -4,7 +4,7 @@ App Lightning que digitaliza a admissão, as avaliações clínicas, o Plano Ind
 
 **Autora:** [Gardênia Sousa](https://www.linkedin.com/in/gardenia-sousa-0002203ba/) · Salesforce Administrator Júnior · Licenciada em Biologia · Estudante de Enfermagem (3.º ano)
 
-Portefólio visual: [Canva](https://www.canva.com/d/hRyY7nFlgp30WnP) · Projeto irmão: [Clínica Mais Saúde](https://github.com/NelcinaSousa/clinica-mais-saude-salesforce)
+Portefólio visual: [Canva](https://www.canva.com/d/oWj1_QgfkvINkCM) · Projeto irmão: [Clínica Mais Saúde](https://github.com/NelcinaSousa/clinica-mais-saude-salesforce)
 
 > **Todos os dados deste projeto são fictícios.** Nomes, números de utente SNS (900000001…) e contactos foram inventados para demonstração. Não foi utilizado qualquer dado real de utentes. Os dados de saúde são categoria especial no **RGPD** (art. 9.º); ver a [secção sobre proteção de dados](#proteção-de-dados-rgpd).
 
